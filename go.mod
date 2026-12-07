@@ -3,7 +3,7 @@ module github.com/kad-xyz/spbstu-mcp
 go 1.26.5
 
 require (
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	golang.org/x/net v0.63.0
 )
 
